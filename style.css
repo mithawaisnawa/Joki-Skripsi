@@ -1,0 +1,505 @@
+:root {
+  --primary: #0f766e;       /* Teal gelap selaras dengan poster */
+  --primary-dark: #115e59;
+  --accent: #0284c7;        /* Biru akademik */
+  --bg-body: #f8fafc;
+  --bg-light: #eef6f6;
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --white: #ffffff;
+  --border: #cbd5e1;
+  --shadow: 0 4px 20px rgba(15, 118, 110, 0.08);
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 68px;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--primary-dark);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--primary-dark);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #0f766e 0%, #0369a1 100%);
+  color: var(--white);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.16);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  max-width: 720px;
+  margin: 0 auto 24px;
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+.tagline {
+  display: inline-block;
+  background: #facc15;
+  color: #0f172a;
+  font-weight: 800;
+  padding: 10px 22px;
+  border-radius: 8px;
+  margin-bottom: 32px;
+  font-size: 1rem;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: var(--white);
+  color: var(--primary-dark);
+}
+
+.btn-outline {
+  border: 2px solid var(--white);
+  color: var(--white);
+}
+
+/* Sections */
+.section {
+  padding: 72px 0;
+}
+
+.bg-light {
+  background-color: var(--bg-light);
+}
+
+.section-header {
+  margin-bottom: 36px;
+}
+
+.section-header.center {
+  text-align: center;
+}
+
+.section-desc {
+  max-width: 720px;
+  margin: 12px auto 0;
+  color: var(--text-muted);
+}
+
+.pill {
+  display: inline-block;
+  background: #ccfbf1;
+  color: var(--primary-dark);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.section-header h2 {
+  font-size: 1.85rem;
+  color: var(--text-main);
+}
+
+/* Cards & Grids */
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+  border: 1px solid #e2e8f0;
+}
+
+.highlight-card {
+  border-left: 6px solid var(--primary);
+}
+
+.lead-text {
+  font-size: 1.12rem;
+  color: var(--text-main);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Method Cards */
+.icon-box {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.method-card h3 {
+  margin-bottom: 8px;
+  color: var(--primary-dark);
+}
+
+.method-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* Stats */
+.stat-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  border-top: 5px solid var(--primary);
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+/* Progress Bars */
+.progress-group {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.progress-bar {
+  background: #e2e8f0;
+  height: 12px;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  height: 100%;
+  border-radius: 999px;
+}
+
+/* Impact List */
+.impact-list {
+  list-style: none;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.impact-list li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.impact-icon {
+  font-size: 1.5rem;
+  background: var(--bg-light);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.impact-list p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+/* Value & SDG Cards */
+.value-card h3 {
+  color: var(--primary-dark);
+  margin-bottom: 12px;
+}
+
+.clean-list {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.95rem;
+}
+
+.sdg-card {
+  background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%);
+  border-color: #bfdbfe;
+}
+
+.sdg-badge {
+  display: inline-block;
+  background: #00689d;
+  color: var(--white);
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+}
+
+/* Solusi & Program */
+.step-list, .check-list {
+  margin-top: 16px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 0.95rem;
+}
+
+.check-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.check-list li::before {
+  content: "✔ ";
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.quote-box {
+  margin-top: 24px;
+  background: var(--primary-dark);
+  color: var(--white);
+  padding: 18px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.quote-box strong {
+  display: block;
+  font-size: 1.05rem;
+  color: #facc15;
+}
+
+.quote-box span {
+  font-size: 0.9rem;
+}
+
+/* Rekomendasi Buku */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  border: 1px solid var(--primary);
+  background: var(--white);
+  color: var(--primary-dark);
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.book-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: transform 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+}
+
+.book-tag {
+  align-self: flex-start;
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.book-card h3 {
+  font-size: 1.12rem;
+  margin-bottom: 6px;
+  color: var(--text-main);
+}
+
+.book-card .author {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.book-card .book-desc {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.book-card.hidden {
+  display: none;
+}
+
+/* Footer */
+.footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 32px 0;
+}
+
+.footer strong {
+  color: var(--white);
+}
+
+.footer .small {
+  font-size: 0.85rem;
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+  .grid-2, .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
